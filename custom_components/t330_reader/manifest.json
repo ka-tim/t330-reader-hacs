@@ -6,7 +6,7 @@
   "documentation": "https://github.com/REPLACE_ME/t330_reader_hacs",
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/REPLACE_ME/t330_reader_hacs/issues",
-  "requirements": [],
+  "requirements": ["pyserial==3.5"],
   "version": "0.1.0"
 }
 
