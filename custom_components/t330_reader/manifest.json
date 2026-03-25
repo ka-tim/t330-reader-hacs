@@ -1,7 +1,7 @@
 {
   "domain": "t330_reader",
   "name": "T330 Reader",
-  "codeowners": [],
+  "codeowners": ["@ka-tim"],
   "config_flow": true,
   "documentation": "https://github.com/ka-tim/t330-reader-hacs",
   "iot_class": "local_polling",

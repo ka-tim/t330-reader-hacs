@@ -1,0 +1,15 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "T330 Reader",
+        "description": "Configure the serial port and polling interval.",
+        "data": {
+          "port": "Serial port",
+          "scan_interval": "Scan interval (seconds)"
+        }
+      }
+    }
+  }
+}
+
